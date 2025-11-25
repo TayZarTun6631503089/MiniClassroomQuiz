@@ -1,0 +1,11 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="16" cy="16" r="16" fill="#3B82F6"/>
+  
+  <!-- Book icon -->
+  <path d="M9 7C9 6.44772 9.44772 6 10 6H14C14.5523 6 15 6.44772 15 7V24C15 24.5523 14.5523 25 14 25H10C9.44772 25 9 24.5523 9 24V7Z" fill="white"/>
+  <path d="M17 7C17 6.44772 17.4477 6 18 6H22C22.5523 6 23 6.44772 23 7V24C23 24.5523 22.5523 25 22 25H18C17.4477 25 17 24.5523 17 24V7Z" fill="white"/>
+  
+  <!-- Checkmark -->
+  <path d="M11.5 15L13 16.5L15.5 12" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
